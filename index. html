@@ -1,3 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>V-Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+
+<nav>
+  
+<h2 class="logo">V-Portfolio</h2>
+    
+<a href="#home">Home</a>
+<a href="#about">About</a>
+<a href="#skills">Skills</a>
+<a href="#education">Education
+
 <link rel="stylesheet" href="style.css">
 <nav>
   
