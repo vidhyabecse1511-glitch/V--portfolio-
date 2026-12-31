@@ -174,7 +174,7 @@ footer {
   padding: 25px;
   margin-top: 30px;
   border-radius: 15px;
-
+}
 @media (max-width: 600px) {
   nav {
     flex-wrap: wrap;
@@ -214,20 +214,18 @@ nav a {
     box-sizing: border-box;
   }
 }
-    
 #projects {
   text-align: center;
   padding: 30px 15px;
 }
 
 .project-card img {
-  width: 100%;
-  max-width: 300px;
-  height: 180px;
+  width: 20px !important;
+  height: 20px !important;
   object-fit: cover;
-  border-radius: 10px;
+  border-radius: 5px;
   display: block;
-  margin: 15px auto;
+  margin: 8px auto;
 }
 
 .project-card {
@@ -472,6 +470,349 @@ nav a:hover {
   border-radius: 25px;
   cursor: pointer;
 }
-    
+/* Professional Home Page */
 
-  
+#home {
+  min-height: 420px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 50px 20px;
+  margin: 25px auto;
+  max-width: 1000px;
+  background: linear-gradient(135deg, #312e81, #7c3aed, #a855f7);
+  color: white;
+  border-radius: 25px;
+  box-shadow: 0 8px 25px rgba(91, 75, 219, 0.25);
+}
+
+.home-tag {
+  font-size: 14px;
+  letter-spacing: 3px;
+  font-weight: bold;
+  color: #facc15;
+}
+
+#home h1 {
+  font-size: 42px;
+  margin: 15px 0;
+  color: white;
+}
+
+#home h2 {
+  font-size: 25px;
+  margin-bottom: 15px;
+  color: #e9d5ff;
+}
+
+#home p {
+  max-width: 600px;
+  line-height: 1.8;
+  font-size: 18px;
+}
+
+.home-buttons {
+  display: flex;
+  gap: 15px;
+  justify-content: center;
+  flex-wrap: wrap;
+  margin-top: 20px;
+}
+
+.home-buttons .project-btn {
+  display: inline-block;
+  background: white;
+  color: #5b4bdb;
+  padding: 13px 22px;
+  border-radius: 10px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.home-buttons .project-btn:hover {
+  background: #facc15;
+  color: #312e81;
+}
+/* Professional About Section */
+
+#about {
+  background: white;
+  max-width: 900px;
+  margin: 30px auto;
+  padding: 50px 25px;
+  border-radius: 25px;
+  text-align: center;
+  box-shadow: 0 8px 25px rgba(91, 75, 219, 0.12);
+}
+
+#about h2 {
+  color: #5b4bdb;
+  font-size: 34px;
+  margin-bottom: 25px;
+}
+
+#about p {
+  color: #444;
+  font-size: 17px;
+  line-height: 1.9;
+}
+
+#about .profile-img {
+  width: 170px;
+  height: 170px;
+  border: 5px solid #e9d5ff;
+  border-radius: 50%;
+  object-fit: cover;
+  margin: 20px auto;
+}
+
+#about .project-btn {
+  display: inline-block;
+  margin-top: 15px;
+  padding: 13px 25px;
+  background: #5b4bdb;
+  color: white;
+  text-decoration: none;
+  border-radius: 10px;
+  font-weight: bold;
+}
+
+   /* Professional Skills Section */
+
+#skills {
+  max-width: 900px;
+  margin: 30px auto;
+  padding: 45px 25px;
+  background: white;
+  border-radius: 25px;
+  box-shadow: 0 8px 25px rgba(91, 75, 219, 0.12);
+}
+
+#skills h2 {
+  color: #5b4bdb;
+  font-size: 34px;
+  margin-bottom: 30px;
+}
+
+.skill-box {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 18px;
+}
+
+.skill-box p {
+  background: #ede9fe;
+  color: #5b4bdb;
+  padding: 15px 25px;
+  border-radius: 12px;
+  font-weight: bold;
+  transition: 0.3s ease;
+}
+
+.skill-box p:hover {
+  background: #5b4bdb;
+  color: white;
+  transform: translateY(-5px);
+} 
+/* Professional Projects Section */
+
+#projects {
+  max-width: 1000px;
+  margin: 30px auto;
+  padding: 45px 25px;
+  background: #f8f7ff;
+  border-radius: 25px;
+}
+
+#projects h2 {
+  color: #5b4bdb;
+  font-size: 34px;
+  margin-bottom: 30px;
+}
+
+.project-card {
+  display: inline-block;
+  vertical-align: top;
+  width: 40%;
+  min-width: 250px;
+  margin: 15px;
+  padding: 20px;
+  background: white;
+  border-radius: 18px;
+  box-shadow: 0 5px 20px rgba(91,75,219,0.12);
+  box-sizing: border-box;
+}
+
+.project-card h3 {
+  color: #5b4bdb;
+  font-size: 22px;
+}
+
+.project-card p {
+  color: #555;
+  line-height: 1.7;
+}
+  /* Education & Certifications */
+
+#education,
+#certifications {
+  max-width: 900px;
+  margin: 30px auto;
+  padding: 40px 25px;
+  background: #f8f7ff;
+  border-radius: 25px;
+}
+
+#education h2,
+#certifications h2 {
+  color: #5b4bdb;
+  font-size: 32px;
+  margin-bottom: 25px;
+}
+
+.education-card,
+.certificate-card {
+  background: white;
+  padding: 25px;
+  margin: 18px auto;
+  max-width: 600px;
+  border-radius: 16px;
+  box-shadow: 0 5px 18px rgba(91,75,219,0.12);
+  transition: 0.3s ease;
+}
+
+.education-card h3,
+.certificate-card h3 {
+  color: #5b4bdb;
+}
+
+.education-card p,
+.certificate-card p {
+  color: #555;
+  line-height: 1.7;
+}
+
+.education-card:hover,
+.certificate-card:hover {
+  transform: translateY(-5px);
+}
+/* Experience & Achievements */
+
+#experience,
+#achievements {
+  max-width: 900px;
+  margin: 30px auto;
+  padding: 40px 25px;
+  background: #f8f7ff;
+  border-radius: 25px;
+}
+
+#experience h2,
+#achievements h2 {
+  color: #5b4bdb;
+  font-size: 32px;
+  margin-bottom: 25px;
+}
+
+.experience-card,
+.achievement-card {
+  background: white;
+  max-width: 600px;
+  margin: 18px auto;
+  padding: 25px;
+  border-radius: 16px;
+  box-shadow: 0 5px 18px rgba(91,75,219,0.12);
+  transition: 0.3s ease;
+}
+
+.experience-card h3,
+.achievement-card h3 {
+  color: #5b4bdb;
+}
+
+.experience-card p,
+.achievement-card p {
+  color: #555;
+  line-height: 1.7;
+}
+
+.experience-card:hover,
+.achievement-card:hover {
+  transform: translateY(-5px);
+}
+/* Professional Contact Section */
+
+#contact {
+  max-width: 900px;
+  margin: 35px auto;
+  padding: 45px 25px;
+  background: white;
+  border-radius: 25px;
+  box-shadow: 0 8px 25px rgba(91,75,219,0.12);
+}
+
+#contact h2 {
+  color: #5b4bdb;
+  font-size: 34px;
+  margin-bottom: 25px;
+}
+
+#contact-form {
+  max-width: 500px;
+  margin: auto;
+}
+
+#contact-form input,
+#contact-form textarea {
+  width: 100%;
+  padding: 15px;
+  margin: 12px 0;
+  border: 2px solid #e5e7eb;
+  border-radius: 12px;
+  box-sizing: border-box;
+  font-size: 16px;
+  outline: none;
+}
+
+#contact-form input:focus,
+#contact-form textarea:focus {
+  border-color: #5b4bdb;
+}
+
+#contact-form button {
+  background: #5b4bdb;
+  color: white;
+  padding: 14px 30px;
+  border-radius: 12px;
+  border: none;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+#contact-form button:hover {
+  background: #312e81;
+}
+/* Professional Footer */
+
+footer {
+  background: linear-gradient(135deg, #312e81, #7c3aed);
+  color: white;
+  text-align: center;
+  padding: 35px 20px;
+  margin-top: 40px;
+  border-radius: 20px 20px 0 0;
+}
+
+footer h3 {
+  font-size: 25px;
+  margin-bottom: 12px;
+}
+
+footer p {
+  font-size: 15px;
+  line-height: 1.7;
+  color: #e9d5ff;
+}
