@@ -174,7 +174,7 @@ footer {
   padding: 25px;
   margin-top: 30px;
   border-radius: 15px;
-}
+
 @media (max-width: 600px) {
   nav {
     flex-wrap: wrap;
@@ -214,6 +214,7 @@ nav a {
     box-sizing: border-box;
   }
 }
+    
 #projects {
   text-align: center;
   padding: 30px 15px;
